@@ -118,7 +118,7 @@ export const contacts = {
   socials: [
     { name: 'GitHub', icon: 'github', link: 'https://github.com/qqqYara' },
     { name: 'LinkedIn', icon: 'linkedin', link: 'https://www.linkedin.com/in/yaroslav-mitiuk-5a674a177/' },
-    { name: 'Telegram', icon: 'telegram', link: 'https://t.me/your_username' },
+    { name: 'Telegram', icon: 'telegram', link: 'https://t.me/yara_ymv' },
     { name: 'Discord', icon: 'discord', link: 'https://discord.com/users/169198503136854016' },
   ],
 }
